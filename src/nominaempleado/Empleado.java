@@ -17,7 +17,7 @@ public class Empleado {
     public Empleado(String nombre, String apellido, double salarioMensual) {
         this.nombre = nombre;
         this.apellido = apellido;
-        this.salarioMensual = salarioMensual;
+        setSalarioMensual(salarioMensual);
     }
 
     public String getNombre() {
@@ -48,5 +48,9 @@ public class Empleado {
         }
     }
     
-    
+    public void imprimirInformacion(int numEmpleado){
+        System.out.println("\n#### Datos del Empleado No. " + numEmpleado + " ####\n");
+        System.out.println("Nombre completo: " + nombre + " " + apellido);
+        System.out.println("Salario mensual: " + salarioMensual);
+    } 
 }
